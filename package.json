@@ -1,6 +1,6 @@
 {
   "name": "racer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Racer — a top-down racing game played in the browser, written in TypeScript and React",
   "keywords": [
