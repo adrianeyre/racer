@@ -4,7 +4,7 @@ exports[`Draw Sprite > Should render correctly 1`] = `
 <DocumentFragment>
   <div
     class="game-sprite"
-    style="width: 0px; height: 0px; opacity: 1; -webkit-transform: translate3d(0px, 0px, 0); transform: translate3d(0px, 0px, 0); z-index: 7000;"
+    style="width: 0px; height: 0px; opacity: 1; transform: translate3d(0px, 0px, 0px); z-index: 7000;"
   >
     <img
       alt="sprite"
