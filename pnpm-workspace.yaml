@@ -1,0 +1,18 @@
+# sass pulls in @parcel/watcher, whose install script only builds the native
+# file watcher behind `sass --watch`. Vite compiles the SCSS itself, so the
+# watcher is never used and its build stays off.
+allowBuilds:
+  '@parcel/watcher': false
+
+# The latest conventionalcommits preset renders release notes only with
+# conventional-changelog-writer 9, and the latest release-notes-generator and
+# commit-analyzer, which semantic-release brings, still ask for 8. Drop this
+# once they take 9.
+overrides:
+  conventional-changelog-writer: ^9.3.0
+
+# typescript-eslint asks for a 7.1 build of @typescript/native as an optional
+# peer; the 7.0 release, which `tsc` runs here, typechecks the same code.
+peerDependencyRules:
+  allowedVersions:
+    '@typescript/native': '7'
